@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-negre-954a77196/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"></a>
-  <a href="https://lucasnegre.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Portfolio"></a>
+  <a href="https://lucasnegre.vercel.app/"><img src="portfolio.svg" width="48" alt="Portfolio"></a>
 </p>
 
 ## About me
