@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Lucas 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=E4002B&center=true&vCenter=true&width=600&lines=IT+Manager+%40+Bonnefis+Automobile;Full+Stack+Developer;TypeScript+%C2%B7+NestJS+%C2%B7+React" alt="IT Manager at Bonnefis Automobile — Full Stack Developer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=E4002B&center=true&vCenter=true&width=600&lines=IT+%26+Software+Lead+%40+Bonnefis+Automobile;Full+Stack+Developer;TypeScript+%C2%B7+NestJS+%C2%B7+React" alt="IT &amp; Software Lead at Bonnefis Automobile — Full Stack Developer">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## About me
 
-- 💼 **IT Manager at Bonnefis Automobile**, a premium used-vehicle dealer founded in 1923 in Aveyron, France
+- 💼 **IT & Software Lead at Bonnefis Automobile**, a premium used-vehicle dealer founded in 1923 in Aveyron, France
 - 🎓 Graduate of Holberton School, with an RNCP level 6 diploma (bachelor's level)
 - 🎬 A first career in animation and project management before moving to software
 - 📍 Rodez, France
